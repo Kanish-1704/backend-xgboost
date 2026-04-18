@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+joblib
+numpy
+google-genai
+shap
+xgboost
+pandas
+scikit-learn
+gunicorn
